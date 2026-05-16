@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# Go
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+*.coverprofile
+profile.cov
+
+# Local / agent (do not commit machine-specific overrides)
+.claude/settings.local.json
+
+# App output
+/downloads/
+
+# Docker / local logs
+*.log
+
+# Local / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key

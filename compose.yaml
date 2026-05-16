@@ -1,0 +1,11 @@
+services:
+  downloader:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./downloads:/downloads
+    environment:
+      - YOUTUBE_URL=${YOUTUBE_URL:-https://www.youtube.com/watch?v=...}
+    # Override URL at runtime:
+    #   YOUTUBE_URL="https://youtu.be/XYZ" podman-compose run --rm downloader
